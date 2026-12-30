@@ -1,0 +1,128 @@
+.header {
+  text-align: center;
+  background-color: #f6f7f8;
+  border: 1px solid #d6d9dc;
+  border-radius: 3px;
+
+  width: 80%;
+  margin: 2rem 0;
+  padding: 1.5rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+.cv-form {
+  width: 80%;
+}
+.education-fields,
+.general-info-field,
+.practical-exp-field {
+  background-color: #f6f7f8;
+  border: 1px solid #d6d9dc;
+  border-radius: 3px;
+  padding: 4rem;
+  margin: 0 0 2rem 0;
+}
+.section-header {
+  text-align: center;
+}
+.form-row {
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row input[type="date"] {
+  background-color: #ffffff;
+  border: 1px solid #d6d9dc;
+  border-radius: 3px;
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+.form-row label {
+  margin-bottom: 1rem;
+}
+
+.form-row input[type="text"]:invalid,
+.form-row input[type="email"]:invalid {
+  border: 1px solid #d55c5f;
+  color: #d55c5f;
+  box-shadow: none; /* Remove default red glow in Firefox */
+}
+
+.form-row textarea {
+  font-family: "Helvetica", "Arial", sans-serif;
+  font-size: 1rem;
+
+  border: 1px solid #d6d9dc;
+  border-radius: 3px;
+
+  min-height: 15rem;
+  margin-bottom: 0.3rem;
+  padding: 0.5rem;
+  resize: none;
+}
+.form-row .instructions {
+  color: #999999;
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+.buttons {
+  text-align: center;
+}
+.buttons button {
+  font-size: 1.2rem;
+  font-weight: bold;
+
+  color: #ffffff;
+  background-color: #5995da;
+
+  border: none;
+  border-radius: 3px;
+
+  padding: 0.5rem 2rem;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background-color: #76aeed;
+}
+
+.buttons button:active {
+  background-color: #407fc7;
+}
+
+@media only screen and (min-width: 700px) {
+  .cv-form,
+  .header {
+    width: 600px;
+  }
+  .form-row {
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+  .form-row input[type="text"],
+  .form-row input[type="email"],
+  .form-row input[type="tel"],
+  .form-row input[type="date"],
+  .form-row textarea {
+    width: 250px;
+    height: initial;
+  }
+  .form-row label {
+    text-align: right;
+    width: 11rem;
+    margin-top: 7px;
+    padding-right: 20px;
+  }
+  .form-row .instructions {
+    margin-left: 120px;
+  }
+}
