@@ -1,4 +1,3 @@
-import "react-datepicker/dist/react-datepicker.css";
 
 export function PracticalExperience({
   companyName,
@@ -55,7 +54,7 @@ export function PracticalExperience({
           name="startDate"
           id="startDate"
           dateFormat={"dd/MMM/yyyy"}
-          selected={startDate}
+          value={startDate}
           onChange={handleStartDateChange}
         />
       </div>
@@ -65,7 +64,7 @@ export function PracticalExperience({
           type="date"
           name="endDate"
           id="EndDate"
-          selected={endDate}
+          value={endDate}
           onChange={handleEndDateChange}
         />
       </div>
